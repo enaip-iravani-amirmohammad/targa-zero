@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+build/
+dist/
+
+# Strumenti
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Editor e sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Dati locali: mai targhe vere nel repository
+data/*.json
+!data/demo_fines.json
+.env

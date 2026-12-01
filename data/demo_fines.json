@@ -1,0 +1,12 @@
+[
+  {
+    "plate": "AB123CD",
+    "reference": "DEMO-0001",
+    "amount": "42.00",
+    "fees": "0.00",
+    "description": "Divieto di sosta",
+    "place": "Via Roma 12, Torino",
+    "violation_days_ago": 16,
+    "notified_days_ago": 2
+  }
+]
