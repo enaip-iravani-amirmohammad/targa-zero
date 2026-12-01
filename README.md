@@ -41,3 +41,7 @@ Asal Motevalli · Raana Mirpanji · Arman Farahmand Gohar · Leonardo Iravani
 ## Documenti
 
 [L'idea](progetto/IDEA.md) · [API](docs/api.md) · [Glossario](docs/glossario.md) · [Come contribuire](CONTRIBUTING.md)
+
+## Pitch e design
+
+[Presentazione](pitch/presentazione.pdf) · [Versione offline](pitch/presentazione-offline.html) · [Testo del pitch](pitch/testo-del-pitch.md) · [Tre schermate A4](pitch/tre-schermate-A4.pdf) · [Schermate Figma](docs/design/figma)
